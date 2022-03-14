@@ -16,15 +16,10 @@ Burp Plugin - SSRF King - https://github.com/ethicalhackingplayground/ssrf-king
 
 **4) XXE - ** XML external entity injection (also known as XXE) is a web security vulnerability that allows an attacker to interfere with an application's processing of XML data. It often allows an attacker to view files on the application server filesystem, and to interact with any back-end or external systems that the application itself can access.
 
-Example -
-
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE foo [ <!ENTITY xxe SYSTEM "file:///etc/passwd"> ]>
-<stockCheck><productId>&xxe;</productId></stockCheck>
-
 Prevention - https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html
 
 Burp Plugin -
 
 **1) Office OpenXML Editor -** Burp extension that add a tab to edit Office Open XML document (xlsx,docx,pptx).
+
 **2) Content Type Converter -** Burp extension to convert XML to JSON, JSON to XML, x-www-form-urlencoded to XML, and x-www-form-urlencoded to JSON.
