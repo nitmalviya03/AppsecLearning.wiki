@@ -1,4 +1,4 @@
-Web AppSec - 
+**Web AppSec - **
 
 ****1) Serialization and Deserialization** -** Serialization is a mechanism of writing the state of an object into a byte-stream. Deserialization is self explanatory now. 
 
