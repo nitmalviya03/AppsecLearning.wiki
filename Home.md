@@ -1,6 +1,6 @@
 Web AppSec - 
 
-**1) Serialization and Deserialization** - Serialization is a mechanism of writing the state of an object into a byte-stream. Deserialization is self explanatory now. 
+****1) Serialization and Deserialization** -** Serialization is a mechanism of writing the state of an object into a byte-stream. Deserialization is self explanatory now. 
 
 For more info refer - https://cheatsheetseries.owasp.org/cheatsheets/Deserialization_Cheat_Sheet.html.
 
@@ -14,7 +14,7 @@ Fix - Whitelisting, Blacklisting, 302 redirect validation, Semgrep rule (https:/
 
 Burp Plugin - SSRF King - https://github.com/ethicalhackingplayground/ssrf-king
 
-**4) XXE - ** XML external entity injection (also known as XXE) is a web security vulnerability that allows an attacker to interfere with an application's processing of XML data. It often allows an attacker to view files on the application server filesystem, and to interact with any back-end or external systems that the application itself can access.
+**4) XXE -** XML external entity injection (also known as XXE) is a web security vulnerability that allows an attacker to interfere with an application's processing of XML data. It often allows an attacker to view files on the application server filesystem, and to interact with any back-end or external systems that the application itself can access.
 
 Prevention - https://cheatsheetseries.owasp.org/cheatsheets/XML_External_Entity_Prevention_Cheat_Sheet.html
 
