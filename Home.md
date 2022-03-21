@@ -32,7 +32,7 @@ Example - https://www.mcafee.com/blogs/enterprise/testing-race-conditions-web-ap
 https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html
 https://blog.aquasec.com/docker-security-best-practices
 
-6) GraphQL - 
+**6) GraphQL - **
 https://the-bilal-rizwan.medium.com/graphql-common-vulnerabilities-how-to-exploit-them-464f9fdce696
 https://book.hacktricks.xyz/pentesting/pentesting-web/graphql
 https://escaped.com/graphql-resources-for-penentration-testers
