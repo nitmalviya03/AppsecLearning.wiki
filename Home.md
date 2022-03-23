@@ -41,3 +41,5 @@ https://escaped.com/graphql-resources-for-penentration-testers
 
 **8) JWT -** https://blog.pentesteracademy.com/hacking-jwt-tokens-dictionary-attack-on-symmetric-signing-algorithms-f807dd64f1b5
 
+**9) Oauth -** https://infosecwriteups.com/oauth-2-0-hacking-simplified-part-2-vulnerabilities-and-mitigation-d01dd6d5fa2c
+
