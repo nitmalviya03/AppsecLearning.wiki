@@ -39,3 +39,5 @@ https://escaped.com/graphql-resources-for-penentration-testers
 
 **7) Headers -** https://blog.vnaik.com/posts/web-attacks.html
 
+**8) JWT -** https://blog.pentesteracademy.com/hacking-jwt-tokens-dictionary-attack-on-symmetric-signing-algorithms-f807dd64f1b5
+
