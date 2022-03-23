@@ -36,3 +36,6 @@ https://blog.aquasec.com/docker-security-best-practices
 https://the-bilal-rizwan.medium.com/graphql-common-vulnerabilities-how-to-exploit-them-464f9fdce696
 https://book.hacktricks.xyz/pentesting/pentesting-web/graphql
 https://escaped.com/graphql-resources-for-penentration-testers
+
+**7) Headers -** https://blog.vnaik.com/posts/web-attacks.html
+
