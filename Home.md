@@ -43,3 +43,10 @@ https://escaped.com/graphql-resources-for-penentration-testers
 
 **9) Oauth -** https://infosecwriteups.com/oauth-2-0-hacking-simplified-part-2-vulnerabilities-and-mitigation-d01dd6d5fa2c
 
+Reference - 
+
+**1) CSP -**
+https://stackoverflow.com/questions/30280370/how-does-content-security-policy-csp-work
+https://developers.google.com/web/fundamentals/security/csp
+https://content-security-policy.com/default-src/
+
